@@ -1,6 +1,4 @@
 % ====================== HAGWO (改进版GWO) =========================
-% 作者：基于论文 "GWTHRO" 严格实现（已修复所有公式/伪代码不一致问题）
-% HAGWO: A Hierarchical Adversarial Gray Wolf Optimizer for UAV Collaborative Trajectory Planning
 % 改进点：
 %   1. 动态分层（前期劣狼主导探索，后期优狼主导开发）
 %   2. 分级对抗更新（优狼精炼、中狼Levy扰动、劣狼对抗跳出局部最优）
